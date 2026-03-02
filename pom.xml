@@ -67,7 +67,7 @@
 
     <!-- Profiling -->
     <!-- v2.0.0+ required for JFR profiler support (works on macOS ARM64) -->
-    <pyroscope.version>2.1.2</pyroscope.version>
+    <pyroscope.version>2.4.0</pyroscope.version>
 
     <!-- Code Quality -->
     <sonar.organization>thpham</sonar.organization>
